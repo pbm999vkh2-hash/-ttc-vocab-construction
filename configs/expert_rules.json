@@ -1,0 +1,40 @@
+{
+  "name": "ttc_expert_rules_template",
+  "description": "Domain-neutral template for human-written TTC decoding principles.",
+  "_template_notice": "This file is an example template. It must be adapted to the target domain and the judgments of the consulted experts before experimental use. Add expert terms based on your domain.",
+  "eligibility": {
+    "candidate_min_document_frequency": 2,
+    "candidate_max_length": 10,
+    "foundational_max_length": 7,
+    "foundational_min_keep_votes": 0,
+    "generic_min_document_frequency": 2,
+    "technical_min_length": 2,
+    "technical_max_length": 8,
+    "rule_min_keep_votes": 2,
+    "allow_rule_only_candidates": false
+  },
+  "weights": {
+    "recurring_candidate_support": 50.0,
+    "recurring_foundational_term": 35.0,
+    "foundational_vocabulary": 20.0,
+    "technical_naming_pattern": 35.0,
+    "generic_recurring_candidate": -12.0,
+    "generic_term": -8.0,
+    "excess_length": 1.0,
+    "exclusion": -5.0,
+    "malformed_span": -5.0
+  },
+  "boundary_guidance": [
+    "Prefer compact teachable technical units when a longer span appends ordinary descriptive material.",
+    "Keep a longer span when it names a conventional technical concept, equipment, procedure, protection item, circuit, load, or test item.",
+    "Reject malformed character fragments and partial overlaps that do not form stable vocabulary items."
+  ],
+  "boundary_examples": [],
+  "foundational_terms": [],
+  "generic_terms": [],
+  "technical_markers": [],
+  "technical_suffixes": [],
+  "descriptive_suffixes": [],
+  "exclusion_terms": [],
+  "malformed_fragments": []
+}

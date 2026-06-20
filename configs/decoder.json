@@ -1,0 +1,15 @@
+{
+  "description": "Weights for the additive TTC evidence function.",
+  "action_values": {
+    "KEEP": 1.0,
+    "DEFER": 0.5,
+    "DELETE": 0.0
+  },
+  "node_weights": {
+    "domain_agent": 1.0,
+    "context_agent": 1.0,
+    "pedagogy_agent": 1.0
+  },
+  "alpha": 3.0,
+  "beta": 1.0
+}
